@@ -1,0 +1,12 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# macOS metadata
+.DS_Store
+._*
+
+# Local sample assets & drafts
+10/
+12/
